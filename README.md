@@ -105,8 +105,6 @@ The training data exhibits a significant class imbalance, with the distribution 
 
 4.  **Download Dataset:** The notebook includes a command to download the dataset directly from KaggleHub.
 
-5.  **Run Notebook:** Open and run the `class_timeseris.ipynb` notebook in a Jupyter environment.
-
 -----
 
 ## Key Results / Performance
@@ -148,7 +146,6 @@ This project was a valuable exercise in applying a diverse set of deep learning 
 
 -----
 
-💡 *Some interactive outputs (e.g., plots, widgets) may not display correctly on GitHub. If so, please view this notebook via [nbviewer.org](https://nbviewer.org) for full rendering.*
 
 ## 👤 Author
 
